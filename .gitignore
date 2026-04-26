@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Python / FastAPI
+backend/.venv/
+backend/__pycache__/
+backend/**/*.pyc
+backend/.pytest_cache/
+backend/.mypy_cache/
+
+# SQLite
+backend/*.db
+backend/*.sqlite3
+db/*.db
+db/*.sqlite3
+
+# Env files
+backend/.env
+frontend/.env
+
+doc/*
+**/.gitkeep
