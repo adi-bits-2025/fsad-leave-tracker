@@ -1,17 +1,52 @@
-# Full Stack Assignment Scaffold
+# Employee Leave Management Portal
 
-This workspace is prepared with a simple folder structure for:
-- React frontend
-- FastAPI backend
-- SQLite database (file-based, no Docker required)
+A full-stack web application for managing employee leave requests, approvals, and quotas.
 
-## Project structure
+## Problem Statement
 
-- `frontend/` - React app folder (you can initialize with Vite)
-- `backend/` - FastAPI app folder
+Many organizations handle employee leave through email or chat, leading to delayed approvals, inaccurate leave balances, and poor visibility. This portal lets employees apply for leave, managers approve or reject requests, and HR configure quotas and monitor organization-wide usage.
 
-## Docker and SQLite
+## Tech Stack
 
-SQLite does not require Docker. It runs as a local file (for example `backend/app.db`).
+- **Frontend:** React + Vite
+- **Backend:** FastAPI (Python)
+- **Database:** SQLite (file-based, no Docker required)
 
-You can add Docker later if you want consistent environments, but it is optional for this stack.
+## Project Structure
+
+- `frontend/` — React app
+- `backend/` — FastAPI app
+- `db/` — SQLite database file
+- `doc/` — API docs, architecture, AI usage log
+
+## Quick Start
+
+### Backend
+
+```bash
+cd backend
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python seed.py            # Create demo users and quotas
+uvicorn app.main:app --reload
+```
+
+### Frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+## Demo Accounts (after seeding)
+
+| Role     | Email                  | Password    |
+|----------|------------------------|-------------|
+| HR       | hr@company.com         | hr123       |
+| Manager  | manager1@company.com   | manager123  |
+| Manager  | manager2@company.com   | manager123  |
+| Employee | alice@company.com      | emp123      |
+| Employee | bob@company.com        | emp123      |
+| Employee | charlie@company.com    | emp123      |
