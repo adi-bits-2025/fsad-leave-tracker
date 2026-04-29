@@ -53,7 +53,7 @@ The application was developed iteratively using AI-assisted coding within VS Cod
 
 ### Did AI help or hinder understanding?
 
-**Helped significantly.** The AI tool accelerated development by generating boilerplate code (models, schemas, CRUD routes) that would otherwise take few more hous manually.
+**Helped significantly.** The AI tool accelerated development by generating boilerplate code (models, schemas, CRUD routes) that would otherwise take few more hous manually. Especially the newer models like Opus 4.6 are really good at creating greenfield projects.
 
 Understanding was maintained because:
 - Each layer was built incrementally (models → schemas → routes → pages) rather than all at once.

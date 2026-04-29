@@ -23,5 +23,4 @@ db/*.sqlite3
 backend/.env
 frontend/.env
 
-doc/*
 **/.gitkeep
